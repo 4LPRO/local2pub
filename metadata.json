@@ -1,0 +1,4 @@
+{
+  "name": "local2pub",
+  "description": "Manage Cloudflare Zero Trust tunnels, DNS CNAME routes, and local/Docker Compose port exposure."
+}
